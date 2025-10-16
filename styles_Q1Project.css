@@ -1,0 +1,31 @@
+.center {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 50%;
+}
+
+.centher {
+	margin-left: 20%;
+	margin-right: 20%;
+	text-align: center;
+}
+
+.picture {
+	margin-left: auto;
+	margin-right: auto;
+	border-style: solid; 
+	border-color: deepskyblue;
+	width: 20%;
+	display: block;
+}
+
+.box {
+	background-color: skyblue;
+	border-style: solid;		
+	border-color: deepskyblue;
+	margin-left: 38%;
+	margin-right: 38%;
+	padding: 5px;
+	text-align: center;
+}
